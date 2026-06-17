@@ -8,6 +8,7 @@
   "scripts": {
     "build": "turbo run build",
     "dev": "turbo run dev",
+    "generate:keys": "pnpm --filter @career-copilot/api generate:keys",
     "lint": "turbo run lint",
     "test": "turbo run test",
     "prepare": "husky"

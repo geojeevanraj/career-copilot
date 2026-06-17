@@ -67,7 +67,7 @@ This document establishes the official development standards for the Career Copi
 
 ## 5. Database & ORM (Drizzle)
 
-*   **TypeScript-First Schemas**: Maintain database layouts inside `apps/api/src/database/schema/`.
+*   **TypeScript-First Schemas**: Maintain database layouts inside `packages/database/src/schema/`.
 *   **Explicit Migrations**: Generate migrations using `drizzle-kit generate`. Do not use automatic schema synchronization in production.
 *   **Transaction Locking**: Operations mutating relational records (e.g. updating task completion and milestone metrics) must execute inside a `db.transaction()` block.
 

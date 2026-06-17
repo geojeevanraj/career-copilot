@@ -57,3 +57,8 @@ __pypackages__/
 # Local Storage simulations
 /uploads/
 /minio_data/
+
+# Cryptographic Keys
+keys/
+**/keys/
+*.pem
